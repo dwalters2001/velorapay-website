@@ -1,0 +1,26 @@
+{
+  "routes": [
+    { "route": "/home", "redirect": "/", "statusCode": 301 },
+    { "route": "/index.html", "redirect": "/", "statusCode": 301 },
+    { "route": "/how-it-works", "rewrite": "/how-it-works.html" },
+    { "route": "/security", "rewrite": "/security.html" },
+    { "route": "/about", "rewrite": "/about.html" },
+    { "route": "/contact", "rewrite": "/contact.html" },
+    { "route": "/login", "redirect": "https://portal.velorapay.co.uk", "statusCode": 302 },
+    { "route": "/assets/*", "headers": { "Cache-Control": "public, max-age=604800" } }
+  ],
+  "responseOverrides": {
+    "404": { "rewrite": "/404.html" }
+  },
+  "globalHeaders": {
+    "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()"
+  },
+  "mimeTypes": {
+    ".svg": "image/svg+xml"
+  }
+}
