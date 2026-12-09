@@ -27,8 +27,24 @@
       "rewrite": "/contact.html"
     },
     {
+      "route": "/complaints",
+      "rewrite": "/complaints.html"
+    },
+    {
+      "route": "/fees",
+      "rewrite": "/fees.html"
+    },
+    {
+      "route": "/privacy",
+      "rewrite": "/privacy.html"
+    },
+    {
+      "route": "/cookies",
+      "rewrite": "/cookies.html"
+    },
+    {
       "route": "/login",
-      "redirect": "https://portal.velorapay.co.uk",
+      "redirect": "https://employer.velorapay.co.uk",
       "statusCode": 302
     },
     {
@@ -49,8 +65,7 @@
     "X-Content-Type-Options": "nosniff",
     "X-Frame-Options": "DENY",
     "Referrer-Policy": "strict-origin-when-cross-origin",
-    "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
-    "X-Robots-Tag": "noindex, nofollow"
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()"
   },
   "mimeTypes": {
     ".svg": "image/svg+xml"

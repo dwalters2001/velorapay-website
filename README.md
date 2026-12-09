@@ -12,17 +12,27 @@ staticwebapp.config.json  <- Azure routing, 404 page, security headers
 robots.txt, sitemap.xml
 ```
 
-## Before go-live checklist
+## Before go-live checklist (v2, 9 Dec 2026, aligned to the Equals PM Guidance v13.1)
 
-1. **Brand kit**: replace the values in `:root` in `styles.css`, and swap in the logo and favicon files.
-   If the brand font is a web font, put the files in `assets/fonts/` and add an `@font-face` rule. The
-   security policy only allows fonts served from this site, so don't link to Google Fonts.
-2. **Footer legal text** (every page): add the company number, registered office and VeloraPay's
-   own regulatory status statement (FCA FRN / ICO registration). VeloraPay is a new entity, so use
-   *its* permissions, not the previous business's.
-3. **Check every claim with compliance**, especially on the Security page: safeguarding arrangement,
-   MFA, encryption at rest, dual approval, "reply within one working day".
-4. **Confirm `hello@velorapay.co.uk`** exists and is monitored.
+VeloraPay is not FCA-regulated. Payroll accounts and payments are provided by Equals Money UK Limited.
+Nothing on the site may suggest VeloraPay is regulated, is a bank, or holds or safeguards client money.
+
+1. **Equals mandatory disclaimer (1.3):** replace the yellow `[EQUALS MANDATORY DISCLAIMER]` paragraph in the
+   footer of every page (search for `disclaimer-placeholder`) with the exact wording from the current Equals
+   Financial Promotions Guidance (Client Use), UK payment-services variant. Do not paraphrase.
+2. **Marketing copy review (1.3):** check every page against the guidance's "words and phrases to avoid", then
+   send Equals the page URLs and screenshots for sign-off. Flag any later change that mentions Equals.
+3. **Complaints (1.4):** the homepage links to equalsmoney.com/complaints (in the "Need to make a complaint?"
+   panel and the footer) and to complaints.html. Make sure the complaints inbox is monitored and complaints are
+   forwarded to complaints@equalsmoney.com the same business day.
+4. **Fees (2.1):** complete fees.html with the agreed tariff (Equals must approve retail pricing).
+5. **Privacy policy:** fill in the bracketed items (ICO number, hosting location, retention periods) and have it reviewed.
+6. **Footer company details:** company number, registered office, ICO number (every page).
+7. **Contact inbox:** confirm hello@velorapay.co.uk exists and is monitored.
+8. **Brand kit:** logo adoption is planned for January; swap the logo files then.
+
+Evidence for Equals certification: a screenshot of each page's footer with its URL (1.3), and a screenshot of the
+homepage showing the complaints link (1.4).
 
 ## Deploying to Azure Static Web Apps
 
