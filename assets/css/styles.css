@@ -273,3 +273,6 @@ p { margin: 0 0 1em; }
 .fees-table tr:last-child td { border-bottom: 0; }
 @media (min-width: 900px) { .footer-grid-4 { grid-template-columns: 1.6fr 1fr 1fr 1fr; } }
 .disclaimer-placeholder { color: #ffd27a; }
+
+mark.todo { background: #ffd27a; color: #0d1b2a; padding: 0 .25em; border-radius: 3px; }
+.site-footer mark.todo { background: #ffd27a; color: #0d1b2a; }
