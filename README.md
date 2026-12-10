@@ -14,7 +14,7 @@ robots.txt, sitemap.xml
 
 ## Before go-live checklist (v2, 9 Dec 2026, aligned to the Equals PM Guidance v13.1)
 
-VeloraPay is not FCA-regulated. Payroll accounts and payments are provided by Equals Money UK Limited.
+VeloraPay is not FCA-regulated. Payroll accounts and payments are provided by Equals Money Plc.
 Nothing on the site may suggest VeloraPay is regulated, is a bank, or holds or safeguards client money.
 
 1. **Equals mandatory disclaimer (1.3):** replace the yellow `[EQUALS MANDATORY DISCLAIMER]` paragraph in the
