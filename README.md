@@ -26,8 +26,8 @@ Nothing on the site may suggest VeloraPay is regulated, is a bank, or holds or s
    panel and the footer) and to complaints.html. Make sure the complaints inbox is monitored and complaints are
    forwarded to complaints@equalsmoney.com the same business day.
 4. **Fees (2.1):** complete fees.html with the agreed tariff (Equals must approve retail pricing).
-5. **Privacy policy:** fill in the bracketed items (ICO number, hosting location, retention periods) and have it reviewed.
-6. **Footer company details:** company number, registered office, ICO number (every page).
+5. **Privacy policy:** fill in the bracketed items (hosting location, retention periods) and have it reviewed.
+6. **Footer company details:** company number and registered office (every page).
 7. **Contact inbox:** confirm hello@velorapay.co.uk exists and is monitored.
 8. **Brand kit:** logo adoption is planned for January; swap the logo files then.
 
