@@ -41,7 +41,7 @@
   };
 
   // Hidden spam trap: people never see or fill this in.
-  var trap = el('div', { 'class': 'contact-trap', 'aria-hidden': 'true' });
+  var trap = el('div', { 'class': 'contact-trap', 'aria-hidden': 'true', style: 'position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden' });
   var trapInput = el('input', { type: 'text', name: 'website', tabindex: '-1', autocomplete: 'off' });
   trap.appendChild(trapInput);
   form.appendChild(trap);
