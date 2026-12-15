@@ -69,5 +69,8 @@
   },
   "mimeTypes": {
     ".svg": "image/svg+xml"
+  },
+  "platform": {
+    "apiRuntime": "node:20"
   }
 }

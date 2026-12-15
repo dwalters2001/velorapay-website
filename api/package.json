@@ -1,0 +1,6 @@
+{
+  "name": "velorapay-website-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contact form endpoint. No dependencies: uses Node's built-in fetch and crypto."
+}
