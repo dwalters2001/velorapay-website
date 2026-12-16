@@ -43,6 +43,10 @@
       "rewrite": "/cookies.html"
     },
     {
+      "route": "/user-guide",
+      "rewrite": "/docs/velorapay-user-guide.pdf"
+    },
+    {
       "route": "/login",
       "redirect": "https://employer.velorapay.co.uk",
       "statusCode": 302
@@ -51,6 +55,12 @@
       "route": "/assets/*",
       "headers": {
         "Cache-Control": "public, max-age=604800"
+      }
+    },
+    {
+      "route": "/docs/*",
+      "headers": {
+        "Cache-Control": "public, max-age=3600"
       }
     }
   ],
@@ -68,7 +78,8 @@
     "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()"
   },
   "mimeTypes": {
-    ".svg": "image/svg+xml"
+    ".svg": "image/svg+xml",
+    ".pdf": "application/pdf"
   },
   "platform": {
     "apiRuntime": "node:20"
